@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<empleado>
+
+    <nombre>Maria de Jesus</nombre>
+
+    <apellidos>Martinez Garcia</apellidos>
+
+    <departamento>Desarrollo de Software</departamento>
+
+</empleado>
